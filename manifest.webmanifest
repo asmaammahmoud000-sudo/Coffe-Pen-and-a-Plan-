@@ -1,0 +1,17 @@
+{
+  "name": "My weekly planner",
+  "short_name": "Planner",
+  "description": "Cute weekly planner: tasks, habits, faith tracker, diary, goals, money and languages.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3ede3",
+  "theme_color": "#7a1f2b",
+  "lang": "en",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
